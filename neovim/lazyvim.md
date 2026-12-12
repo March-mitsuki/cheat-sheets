@@ -13,6 +13,10 @@
 - `<leader>qs`: 恢复最新的那个 session
 - `<leader>qS`: 选择一个 session 进行恢复
 
+## 删除 session
+
+- lazyvim 的 session 默认保存在 ~/.local/state/nvim/sessions，直接去删就行了。lazyvim 不会自动删除这些 session。
+
 ## 快速浏览
 
 - `w`: 下一个单词
