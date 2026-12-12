@@ -4,6 +4,15 @@
 
 然后 lazyvim 有一个厉害的就是，回到 normal 模式一般来说要按 `<Esc>` 或者 `<C-[>`，但他可以直接 `<C-s>` 就直接保存加切回普通模式了，其实挺有用的。左右手协调变成左手单独完成了。
 
+## 退出 lazyvim
+
+- `:qa`
+
+## restore session
+
+- `<leader>qs`: 恢复最新的那个 session
+- `<leader>qS`: 选择一个 session 进行恢复
+
 ## 快速浏览
 
 - `w`: 下一个单词
